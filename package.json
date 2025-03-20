@@ -1,0 +1,23 @@
+{
+  "name": "voice-javascript-common",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "scripts": {
+    "clean": "del-cli ./dist/*",
+    "build": "tsc",
+    "pub": "git add . && git commit -m \"Common update\" && npm version patch && npm run build && npm publish --access public"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "del-cli": "^6.0.0"
+  }
+}
