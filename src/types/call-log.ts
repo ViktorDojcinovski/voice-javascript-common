@@ -1,0 +1,20 @@
+import { TwilioFinalStatus } from "../enums";
+
+type CallLog = {
+  sid: string;
+  userId: string;
+  contactId: string;
+  listId: string;
+  direction: string;
+  startedAt: Date;
+  connectedAt: Date | null;
+  endedAt: Date;
+  durationSec: number;
+  lastStatus: TwilioFinalStatus;
+  answeredBy: "human" | "machine" | null;
+  resultLabel: string;
+  needsFollowUp: boolean;
+  followUpAt: Date | null;
+};
+
+export default CallLog;

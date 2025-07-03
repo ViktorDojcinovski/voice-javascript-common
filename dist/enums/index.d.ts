@@ -1,4 +1,4 @@
-import { PowerDialerMode } from "./power-dialer-modes";
+import { PowerDialerMode } from "./power-dialer-mode";
 import { UserRole } from "./user-roles";
 import { TelephonyConnection } from "./telephony-connection";
 import { WeekDay } from "./weekday";
