@@ -1,6 +1,7 @@
 import Filter from "./filter";
 import Step from "./step";
 type List = {
+    id: string;
     user: string;
     listName: string;
     listPriority: string;
