@@ -22,7 +22,6 @@ type Contact = {
   }[];
   talkingPoints?: [string];
   status?: string;
-  [key: string]: any;
 };
 
 export default Contact;
