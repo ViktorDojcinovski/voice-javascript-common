@@ -1,6 +1,7 @@
 import { TwilioFinalStatus } from "../enums";
 
 type CallLog = {
+  id: string;
   sid: string;
   userId: string;
   contactId: string;

@@ -1,4 +1,5 @@
 type Contact = {
+  id: string;
   userId: string;
   listId: string;
   email: string;
