@@ -16,6 +16,9 @@ type CallLog = {
   resultLabel: string;
   needsFollowUp: boolean;
   followUpAt: Date | null;
+  recordingSid?: string;
+  recordingUrl?: string;
+  recordingDuration?: number;
   action?: {
     result: string;
     notes: string;
