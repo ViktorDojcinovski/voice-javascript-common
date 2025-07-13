@@ -16,6 +16,11 @@ type CallLog = {
   resultLabel: string;
   needsFollowUp: boolean;
   followUpAt: Date | null;
+  action?: {
+    result: string;
+    notes: string;
+    timestamp: string;
+  };
 };
 
 export default CallLog;
