@@ -1,2 +1,3 @@
 import { normalizePhone } from "./normalizePhone";
-export { normalizePhone };
+import { adminOnlySettings } from "./adminOnlySettings";
+export { normalizePhone, adminOnlySettings };
